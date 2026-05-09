@@ -1,6 +1,7 @@
 # PlantVillage Compression Experiments
 
 This workspace contains PlantVillage training, deep compression, and channel pruning experiments. The notebooks are organized so each cell can be run independently in order.
+Source of the dataset:[PlantVillage Dataset](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset)
 
 ## Setup
 
